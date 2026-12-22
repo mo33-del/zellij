@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.npm-cache/
+.env*
+!.env.example
+*.log
+# Local design archives and planning
+/_planning/
+/.impeccable/
+/design-premium/
+/design-preview/
+/design-v3/
+/design-v4/
+/*.zip
