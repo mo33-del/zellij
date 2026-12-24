@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import {categories,products,formatPrice,categoryUrl} from '../../lib/catalogue';
 import {site,whatsappUrl} from '../../lib/site';
 import {JsonLd,faqLd,breadcrumbLd,abs} from '../../lib/seo';
@@ -55,9 +56,10 @@ export default function Guide(){
  const toc=[['definition','Qu’est-ce que le zellige ?'],['fabrication','Comment est-il fabriqué ?'],['couleurs','Couleurs et motifs'],['comparatif','Zellige, carreau de ciment ou mosaïque ?'],['prix','Combien coûte le zellige ?'],['exterieur','Intérieur, extérieur et gel'],['entretien','Entretien'],['commander','Commander depuis l’étranger'],['glossaire','Glossaire'],['faq','Questions fréquentes']];
  return <main id="accueil" className="guide">
  <JsonLd data={articleLd}/><JsonLd data={howToLd}/><JsonLd data={faqLd(faqs)}/><JsonLd data={breadcrumbLd([['Accueil','/'],['Guide du zellige',url]])}/>
- <div className="shell">
+ <section className="page-hero"><div className="shell">
  <nav className="breadcrumbs" aria-label="Fil d’Ariane"><Link href="/">Accueil</Link> / <span aria-current="page">Guide du zellige</span></nav>
- <header className="guide-head"><h1>{title}</h1><p className="guide-lead">Le zellige est une mosaïque de terre cuite émaillée, taillée et assemblée à la main, dont Fès est le berceau. Ce guide, rédigé par l’atelier Zellij Fassi, explique comment il est fabriqué, ce qu’il coûte, où l’utiliser et comment l’entretenir.</p><p className="guide-meta">Par l’atelier Zellij Fassi, Fès · Mis à jour le <time dateTime={updated}>23 décembre 2026</time></p></header>
+ <header className="guide-head"><h1>{title}</h1><p className="guide-lead">Le zellige est une mosaïque de terre cuite émaillée, taillée et assemblée à la main, dont Fès est le berceau. Ce guide, rédigé par l’atelier Zellij Fassi, explique comment il est fabriqué, ce qu’il coûte, où l’utiliser et comment l’entretenir.</p><p className="guide-meta">Par l’atelier Zellij Fassi, Fès · Mis à jour le <time dateTime={updated}>23 décembre 2026</time></p></header></div></section>
+ <div className="shell">
  <div className="guide-layout">
  <aside className="guide-toc" aria-label="Sommaire"><p>Sommaire</p><ol>{toc.map(([id,t])=><li key={id}><a href={'#'+id}>{t}</a></li>)}</ol></aside>
  <article className="guide-body">
@@ -69,7 +71,7 @@ export default function Guide(){
  <section id="fabrication"><h2>Comment le zellige est-il fabriqué ?</h2>
  <p className="answer">La fabrication passe par six étapes manuelles, de l’argile brute à l’assemblage du motif par le maâlem.</p>
  <ol className="guide-steps">{steps.map(([n,t])=><li key={n}><h3>{n}</h3><p>{t}</p></li>)}</ol>
- <figure className="guide-figure"><img src="/img/artisan.webp" alt="Artisan de Fès taillant des tesselles de zellige au marteau" width="1024" height="1536" loading="lazy"/><figcaption>La taille des tesselles au menqach, à l’atelier.</figcaption></figure></section>
+ <figure className="guide-figure"><Image src="/img/artisan.webp" alt="Artisan de Fès taillant des tesselles de zellige au marteau" width={1024} height={1536} sizes="(max-width: 850px) 100vw, 720px"/><figcaption>La taille des tesselles au menqach, à l’atelier.</figcaption></figure></section>
 
  <section id="couleurs"><h2>Quelles sont les couleurs et les motifs du zellige ?</h2>
  <p className="answer">Les couleurs traditionnelles sont le blanc, le noir, le vert, le bleu de Fès, le miel, le turquoise et le rouge brique, obtenues à partir d’oxydes métalliques.</p>
@@ -102,7 +104,8 @@ export default function Guide(){
  <section id="faq"><h2>Questions fréquentes sur le zellige</h2>
  <FaqList items={faqs}/></section>
 
- <aside className="guide-cta"><h2>Un projet en zellige ?</h2><p>Envoyez-nous une photo de votre espace : nous vous répondons avec une proposition et un devis sous 24 h.</p><a className="button button-whatsapp" href={whatsappUrl('Bonjour Zellij Fassi, j’ai lu votre guide et j’ai un projet en zellige.')} target="_blank" rel="noopener" data-track="whatsapp_guide"><Icon name="whatsapp"/>Demander un devis gratuit</a></aside>
- </article></div></div>
+
+ </article>
+ <aside className="guide-aside"><div className="guide-cta"><h2>Un projet en zellige ?</h2><p>Envoyez-nous une photo de votre espace : nous vous répondons avec une proposition et un devis sous 24 h.</p><ul className="guide-cta-list"><li><Icon name="check" size={16}/>Taillé main à Fès</li><li><Icon name="check" size={16}/>Sur mesure, toutes dimensions</li><li><Icon name="check" size={16}/>Livraison protégée en caisse bois</li></ul><a className="button button-whatsapp" href={whatsappUrl('Bonjour Zellij Fassi, j’ai lu votre guide et j’ai un projet en zellige.')} target="_blank" rel="noopener" data-track="whatsapp_guide"><Icon name="whatsapp"/>Demander un devis gratuit</a></div></aside></div></div>
  </main>;
 }
