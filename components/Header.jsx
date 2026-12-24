@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import Icon from './Icon';
 import {site,whatsappUrl,quoteMessage} from '../lib/site';
-const links=[['/catalogue.html','Catalogue'],['/catalogue.html?categorie=fontaines','Fontaines'],['/catalogue.html?categorie=tables','Tables'],['/catalogue.html?categorie=vasques','Vasques'],['/atelier','L’atelier'],['/guide-zellige','Guide du zellige'],['/contact','Contact']];
+const links=[['/fontaines','Fontaines'],['/nuancier','Nuancier'],['/atelier','L’atelier'],['/guide-zellige','Guide du zellige'],['/contact','Contact']];
 export default function Header() {
  const [open,setOpen]=useState(false);
  const close=()=>setOpen(false);

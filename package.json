@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev -H 0.0.0.0 -p 3056",
     "build": "next build",
-    "start": "next start -H 0.0.0.0 -p 3056"
+    "start": "next start -H 0.0.0.0 -p 3056",
+    "photos": "node scripts/import-fountain-photos.mjs"
   },
   "dependencies": {
     "next": "16.3.8",

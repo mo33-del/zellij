@@ -1,25 +1,23 @@
 # Zellij Fassi
 
-> Atelier de zellige de Fès (Maroc). Zellij Fassi conçoit et fabrique à la main des fontaines, tables, vasques, miroirs, panneaux décoratifs et jardinières en zellige — terre cuite émaillée, taillée tesselle par tesselle et assemblée par des maâlems. Chaque pièce est réalisable sur mesure (dimensions, couleurs, motif), fabriquée en 4 à 8 semaines et expédiée en caisse bois au Maroc, en Europe et à l’international. Prix affichés en dirhams marocains (MAD), devis gratuit sous 24 h.
+> Atelier de zellige basé à Marrakech (Maroc), travaillant le zellige de Fès. Zellij Fassi conçoit et fabrique à la main des fontaines murales en zellige — terre cuite émaillée, taillée tesselle par tesselle et assemblée par des maâlems. Chaque pièce est réalisable sur mesure (dimensions, couleurs, motif), fabriquée en 4 à 8 semaines et expédiée en caisse bois au Maroc, en Europe et à l’international. Prix affichés en dirhams marocains (MAD), devis gratuit sous 24 h.
 
 ## Pages principales
 
 - [Accueil](https://zellijfassi.com/): présentation de l’atelier, collections, étapes de commande et FAQ.
 - [Guide du zellige de Fès](https://zellijfassi.com/guide-zellige): définition, fabrication en six étapes, couleurs et motifs, comparatif zellige / carreau de ciment / mosaïque, fourchettes de prix, usage extérieur et gel, entretien, commande depuis l’étranger, glossaire.
-- [Catalogue complet](https://zellijfassi.com/catalogue.html): 18 modèles avec prix de départ et dimensions.
+- [Catalogue](https://zellijfassi.com/catalogue): les 24 fontaines murales.
+- [Nuancier des émaux](https://zellijfassi.com/nuancier): 91 références d’émaux de Fès (codes fournisseur 1001 à 1127, VH3, Bejmat 1099), composition de palette et demande d’échantillons.
 
 ## Collections
 
-- [Fontaines en zellige](https://zellijfassi.com/catalogue.html?categorie=fontaines): fontaines murales et fontaines de jardin, à partir de 4 800 MAD.
-- [Tables en zellige](https://zellijfassi.com/catalogue.html?categorie=tables): tables rondes, basses et de repas, à partir de 2 400 MAD.
-- [Vasques en zellige](https://zellijfassi.com/catalogue.html?categorie=vasques): vasques à poser rondes, carrées et doubles, à partir de 1 850 MAD.
-- [Miroirs en zellige](https://zellijfassi.com/catalogue.html?categorie=miroirs): miroirs en ogive, ronds et rectangulaires, à partir de 1 250 MAD.
-- [Panneaux décoratifs](https://zellijfassi.com/catalogue.html?categorie=panneaux): panneaux muraux, rosaces et tableaux, à partir de 1 850 MAD.
-- [Jardinières en zellige](https://zellijfassi.com/catalogue.html?categorie=jardinieres): jardinières, cache-pots et bacs, à partir de 690 MAD.
+- [Fontaines en zellige](https://zellijfassi.com/fontaines): 24 fontaines murales (références ZF-002 à ZF-108) en bleu de Fès, vert, polychrome, motifs palmier et arbre de vie, ou zellige naturel ; taille standard 120 × 80 cm à 5 200 MAD, sur mesure sur devis.
 
 ## Faits clés
 
-- Fabrication : à la main à Fès, de l’argile à l’assemblage.
+- Fabrication : à la main dans l’atelier de Marrakech, avec du zellige (tesselles émaillées) venant de Fès.
+- Support au choix : ciment (plus lourd, plus robuste) ou résine (plus légère), sans différence de prix.
+- Fontaines murales standard : 120 × 80 cm, 5 200 MAD.
 - Sur mesure : dimensions, couleurs et motifs adaptés à chaque projet.
 - Délai : 4 à 8 semaines de fabrication.
 - Livraison : Maroc, Europe et international, en caisse bois sur mesure.

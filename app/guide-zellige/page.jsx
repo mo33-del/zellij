@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import {categories,products,formatPrice,categoryUrl} from '../../lib/catalogue';
+import {categories,products,formatPrice,categoryUrl,priced} from '../../lib/catalogue';
 import {site,whatsappUrl} from '../../lib/site';
-import {JsonLd,faqLd,breadcrumbLd,abs} from '../../lib/seo';
+import {JsonLd,faqLd,breadcrumbLd,abs,webPageLd} from '../../lib/seo';
 import Icon from '../../components/Icon';
 import FaqList from '../../components/FaqList';
+import {guideExtraFaqs} from '../../lib/faqs';
 
 const url='/guide-zellige';
 const updated='2026-12-23';
@@ -33,12 +34,12 @@ const compare=[
 
 const faqs=[
  ['Qu’est-ce que le zellige ?','Le zellige (ou zellij) est une mosaïque marocaine faite de petites tesselles de terre cuite émaillée, taillées à la main puis assemblées en motifs géométriques. Fès en est le principal centre de production.'],
- ['Combien coûte une fontaine en zellige ?','Chez Zellij Fassi, une fontaine murale en zellige commence à '+formatPrice(Math.min(...products.filter(p=>p.category==='fontaines').map(p=>p.price)))+' pour 80 × 120 cm. Le prix dépend de la taille, de la complexité du motif, du nombre de couleurs et du système d’eau.'],
+ ['Combien coûte une fontaine en zellige ?','Chez Zellij Fassi, une fontaine murale en taille standard (120 × 80 cm) coûte 5 200 MAD, sur support ciment ou résine au même prix. Une taille sur mesure fait l’objet d’un devis gratuit, selon les dimensions, le motif et le système d’eau.'],
  ['Le zellige résiste-t-il au gel ?','Le zellige est une terre cuite poreuse : en climat froid, les cycles gel-dégel peuvent fissurer l’émail. Pour l’extérieur, on recommande un traitement hydrofuge, un support drainant et, pour les pièces mobiles, un abri pendant l’hiver.'],
  ['Comment entretenir le zellige ?','Un chiffon doux et de l’eau tiède avec un peu de savon noir suffisent. Évitez les produits acides, javellisés ou abrasifs, qui ternissent l’émail et attaquent les joints.'],
  ['Pourquoi le zellige n’est-il pas parfaitement régulier ?','Chaque tesselle est émaillée et taillée à la main : les variations de teinte, de reflet et de forme sont la signature du fait main et non un défaut.'],
- ['Peut-on commander du zellige depuis la France ou l’étranger ?','Oui. Zellij Fassi fabrique chaque pièce à Fès en '+site.leadTime+', puis l’expédie en caisse bois sur mesure au Maroc, en Europe et à l’international. Hors Maroc, des droits ou une TVA d’importation peuvent s’appliquer selon le pays.']
-];
+ ['Peut-on commander du zellige depuis la France ou l’étranger ?','Oui. Zellij Fassi fabrique chaque pièce dans son atelier de Marrakech, avec du zellige de Fès, en '+site.leadTime+', puis l’expédie en caisse bois sur mesure au Maroc, en Europe et à l’international. Hors Maroc, des droits ou une TVA d’importation peuvent s’appliquer selon le pays.']
+].concat(guideExtraFaqs);
 
 const glossary=[
  ['Zellige / zellij','Mosaïque de tesselles de terre cuite émaillée, taillées à la main.'],
@@ -50,15 +51,16 @@ const glossary=[
 ];
 
 export default function Guide(){
- const ranges=categories.map(c=>{const ps=products.filter(p=>p.category===c.id).map(p=>p.price);return [c,Math.min(...ps),Math.max(...ps)];});
+ const ranges=categories.map(c=>{const ps=priced(products.filter(p=>p.category===c.id)).map(p=>p.price);return ps.length?[c,Math.min(...ps),Math.max(...ps)]:[c,null,null];});
+ const all=priced(products).map(p=>p.price);
  const articleLd={'@context':'https://schema.org','@type':'Article',headline:title,description,image:abs('/img/artisan.webp'),datePublished:updated,dateModified:updated,inLanguage:'fr',mainEntityOfPage:abs(url),author:{'@type':'Organization',name:'Atelier Zellij Fassi',url:abs('/')},publisher:{'@id':abs('/')+'#organisation'}};
  const howToLd={'@context':'https://schema.org','@type':'HowTo',name:'Comment le zellige est fabriqué à Fès',step:steps.map(([n,t],i)=>({'@type':'HowToStep',position:i+1,name:n,text:t}))};
  const toc=[['definition','Qu’est-ce que le zellige ?'],['fabrication','Comment est-il fabriqué ?'],['couleurs','Couleurs et motifs'],['comparatif','Zellige, carreau de ciment ou mosaïque ?'],['prix','Combien coûte le zellige ?'],['exterieur','Intérieur, extérieur et gel'],['entretien','Entretien'],['commander','Commander depuis l’étranger'],['glossaire','Glossaire'],['faq','Questions fréquentes']];
  return <main id="accueil" className="guide">
- <JsonLd data={articleLd}/><JsonLd data={howToLd}/><JsonLd data={faqLd(faqs)}/><JsonLd data={breadcrumbLd([['Accueil','/'],['Guide du zellige',url]])}/>
+ <JsonLd data={articleLd}/><JsonLd data={webPageLd({name:title,description,path:url,image:'/img/artisan.webp'})}/><JsonLd data={howToLd}/><JsonLd data={faqLd(faqs)}/><JsonLd data={breadcrumbLd([['Accueil','/'],['Guide du zellige',url]])}/>
  <section className="page-hero"><div className="shell">
  <nav className="breadcrumbs" aria-label="Fil d’Ariane"><Link href="/">Accueil</Link> / <span aria-current="page">Guide du zellige</span></nav>
- <header className="guide-head"><h1>{title}</h1><p className="guide-lead">Le zellige est une mosaïque de terre cuite émaillée, taillée et assemblée à la main, dont Fès est le berceau. Ce guide, rédigé par l’atelier Zellij Fassi, explique comment il est fabriqué, ce qu’il coûte, où l’utiliser et comment l’entretenir.</p><p className="guide-meta">Par l’atelier Zellij Fassi, Fès · Mis à jour le <time dateTime={updated}>23 décembre 2026</time></p></header></div></section>
+ <header className="guide-head"><h1>{title}</h1><p className="guide-lead">Le zellige est une mosaïque de terre cuite émaillée, taillée et assemblée à la main, dont Fès est le berceau. Ce guide, rédigé par l’atelier Zellij Fassi de Marrakech, explique comment il est fabriqué, ce qu’il coûte, où l’utiliser et comment l’entretenir.</p><p className="guide-meta">Par l’atelier Zellij Fassi, Marrakech · Mis à jour le <time dateTime={updated}>23 décembre 2026</time></p></header></div></section>
  <div className="shell">
  <div className="guide-layout">
  <aside className="guide-toc" aria-label="Sommaire"><p>Sommaire</p><ol>{toc.map(([id,t])=><li key={id}><a href={'#'+id}>{t}</a></li>)}</ol></aside>
@@ -82,8 +84,8 @@ export default function Guide(){
  <div className="guide-table-wrap"><table className="guide-table"><thead><tr>{compare[0].map((h,i)=><th key={i} scope="col">{h}</th>)}</tr></thead><tbody>{compare.slice(1).map(r=><tr key={r[0]}><th scope="row">{r[0]}</th>{r.slice(1).map((v,i)=><td key={i}>{v}</td>)}</tr>)}</tbody></table></div></section>
 
  <section id="prix"><h2>Combien coûte une pièce en zellige ?</h2>
- <p className="answer">Chez Zellij Fassi, les pièces vont de {formatPrice(Math.min(...products.map(p=>p.price)))} pour un cache-pot à {formatPrice(Math.max(...products.map(p=>p.price)))} pour une grande fontaine de riad.</p>
- <div className="guide-table-wrap"><table className="guide-table"><thead><tr><th scope="col">Famille</th><th scope="col">À partir de</th><th scope="col">Jusqu’à</th></tr></thead><tbody>{ranges.map(([c,min,max])=><tr key={c.id}><th scope="row"><Link href={categoryUrl(c.id)}>{c.name}</Link></th><td>{formatPrice(min)}</td><td>{formatPrice(max)}</td></tr>)}</tbody></table></div>
+ <p className="answer">Chez Zellij Fassi, une fontaine murale standard de 120 × 80 cm coûte 5 200 MAD, sur support ciment ou résine au même prix ; une taille sur mesure fait l’objet d’un devis.</p>
+ <div className="guide-table-wrap"><table className="guide-table"><thead><tr><th scope="col">Famille</th><th scope="col">À partir de</th><th scope="col">Jusqu’à</th></tr></thead><tbody>{ranges.map(([c,min,max])=><tr key={c.id}><th scope="row"><Link href={categoryUrl(c.id)}>{c.name}</Link></th>{min==null?<td colSpan={2}>Sur devis, selon dimensions</td>:<><td>{formatPrice(min)}</td><td>{formatPrice(max)}</td></>}</tr>)}</tbody></table></div>
  <p>Le prix dépend de quatre facteurs : la surface de zellige, la finesse du motif (plus les tesselles sont petites, plus la taille est longue), le nombre de couleurs et la structure (bassin, pompe, piètement). Le transport et l’emballage sont chiffrés dans le devis.</p></section>
 
  <section id="exterieur"><h2>Peut-on utiliser le zellige en extérieur ?</h2>
@@ -95,7 +97,7 @@ export default function Guide(){
  <ul><li>Évitez les produits acides, javellisés ou abrasifs, qui ternissent l’émail et attaquent les joints.</li><li>Renouvelez l’hydrofuge des joints tous les un à deux ans sur les pièces exposées à l’eau.</li><li>Sur une table, utilisez des sous-verres et des dessous-de-plat pour éviter les chocs thermiques.</li></ul></section>
 
  <section id="commander"><h2>Comment commander du zellige depuis l’étranger ?</h2>
- <p className="answer">Vous envoyez votre projet, vous recevez un devis ferme, puis la pièce est fabriquée à Fès et expédiée en caisse bois jusqu’à chez vous.</p>
+ <p className="answer">Vous envoyez votre projet, vous recevez un devis ferme, puis la pièce est fabriquée dans notre atelier de Marrakech et expédiée en caisse bois jusqu’à chez vous.</p>
  <ol><li>Envoyez le modèle souhaité, vos dimensions et une photo de l’espace.</li><li>Recevez une proposition de couleurs, de motif et un devis sous 24 h.</li><li>Après validation et acompte, la fabrication dure {site.leadTime}, avec photos de l’avancement.</li><li>Livraison au Maroc, en Europe et à l’international. Hors Maroc, des droits ou une TVA d’importation peuvent s’appliquer.</li></ol></section>
 
  <section id="glossaire"><h2>Glossaire du zellige</h2>
@@ -106,6 +108,6 @@ export default function Guide(){
 
 
  </article>
- <aside className="guide-aside"><div className="guide-cta"><h2>Un projet en zellige ?</h2><p>Envoyez-nous une photo de votre espace : nous vous répondons avec une proposition et un devis sous 24 h.</p><ul className="guide-cta-list"><li><Icon name="check" size={16}/>Taillé main à Fès</li><li><Icon name="check" size={16}/>Sur mesure, toutes dimensions</li><li><Icon name="check" size={16}/>Livraison protégée en caisse bois</li></ul><a className="button button-whatsapp" href={whatsappUrl('Bonjour Zellij Fassi, j’ai lu votre guide et j’ai un projet en zellige.')} target="_blank" rel="noopener" data-track="whatsapp_guide"><Icon name="whatsapp"/>Demander un devis gratuit</a></div></aside></div></div>
+ <aside className="guide-aside"><div className="guide-cta"><h2>Un projet en zellige ?</h2><p>Envoyez-nous une photo de votre espace : nous vous répondons avec une proposition et un devis sous 24 h.</p><ul className="guide-cta-list"><li><Icon name="check" size={16}/>Zellige de Fès, fait main à Marrakech</li><li><Icon name="check" size={16}/>Sur mesure, toutes dimensions</li><li><Icon name="check" size={16}/>Livraison protégée en caisse bois</li></ul><a className="button button-whatsapp" href={whatsappUrl('Bonjour Zellij Fassi, j’ai lu votre guide et j’ai un projet en zellige.')} target="_blank" rel="noopener" data-track="whatsapp_guide"><Icon name="whatsapp"/>Demander un devis gratuit</a></div></aside></div></div>
  </main>;
 }
