@@ -1,6 +1,348 @@
 {
  "ZF-002": [
-  "/img/fontaines/fontaine-murale-arche-verte-vert-blanc-zf-002-2.webp",
-  "/img/fontaines/fontaine-murale-arche-verte-vert-blanc-zf-002-3.webp"
+  {
+   "src": "/img/fontaines/fontaine-murale-arche-verte-vert-blanc-zf-002-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Arche verte en zellige de Fès, vert, blanc et vert d’eau, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-arche-verte-vert-blanc-zf-002-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Arche verte en zellige de Fès, vert, blanc et vert d’eau, vue de trois quarts droite",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-arche-verte-vert-blanc-zf-002-2.webp",
+   "label": "En situation 1",
+   "alt": "Fontaine murale Arche verte en zellige de Fès, vert, blanc et vert d’eau, installée dans un patio"
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-arche-verte-vert-blanc-zf-002-3.webp",
+   "label": "En situation 2",
+   "alt": "Fontaine murale Arche verte en zellige de Fès, vert, blanc et vert d’eau, mise en scène avec du mobilier en zellige"
+  }
+ ],
+ "ZF-003": [
+  {
+   "src": "/img/fontaines/fontaine-murale-prestige-or-ocre-vert-bleu-zf-003-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Prestige en zellige de Fès, or, ocre, vert et bleu, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-prestige-or-ocre-vert-bleu-zf-003-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Prestige en zellige de Fès, or, ocre, vert et bleu, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-039": [
+  {
+   "src": "/img/fontaines/fontaine-murale-palmier-brun-ocre-zf-039-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Palmier en zellige de Fès, brun, ocre et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-palmier-brun-ocre-zf-039-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Palmier en zellige de Fès, brun, ocre et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-040": [
+  {
+   "src": "/img/fontaines/fontaine-murale-classique-bleu-blanc-zf-040-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Classique bleue en zellige de Fès, bleu de fès et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-classique-bleu-blanc-zf-040-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Classique bleue en zellige de Fès, bleu de fès et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-041": [
+  {
+   "src": "/img/fontaines/fontaine-murale-palmier-brun-ivoire-zf-041-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Palmier brun en zellige de Fès, brun et ivoire, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-palmier-brun-ivoire-zf-041-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Palmier brun en zellige de Fès, brun et ivoire, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-042": [
+  {
+   "src": "/img/fontaines/fontaine-murale-palmier-vert-ivoire-zf-042-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Palmier vert en zellige de Fès, vert et ivoire, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-palmier-vert-ivoire-zf-042-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Palmier vert en zellige de Fès, vert et ivoire, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-043": [
+  {
+   "src": "/img/fontaines/fontaine-murale-rosaces-bleu-multicolore-zf-043-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Rosaces bleues en zellige de Fès, bleu, blanc et multicolore, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-rosaces-bleu-multicolore-zf-043-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Rosaces bleues en zellige de Fès, bleu, blanc et multicolore, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-044": [
+  {
+   "src": "/img/fontaines/fontaine-murale-etoiles-bleu-rouge-vert-zf-044-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Étoiles en zellige de Fès, bleu, rouge, vert et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-etoiles-bleu-rouge-vert-zf-044-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Étoiles en zellige de Fès, bleu, rouge, vert et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-045": [
+  {
+   "src": "/img/fontaines/fontaine-murale-compacte-bleu-rouge-vert-jaune-zf-045-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Compacte en zellige de Fès, bleu, rouge, vert et jaune, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-compacte-bleu-rouge-vert-jaune-zf-045-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Compacte en zellige de Fès, bleu, rouge, vert et jaune, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-046": [
+  {
+   "src": "/img/fontaines/fontaine-murale-grande-rosace-multicolore-zf-046-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Grande rosace en zellige de Fès, multicolore et bleu, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-grande-rosace-multicolore-zf-046-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Grande rosace en zellige de Fès, multicolore et bleu, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-047": [
+  {
+   "src": "/img/fontaines/fontaine-murale-turquoise-bleu-multicolore-zf-047-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Turquoise en zellige de Fès, turquoise, bleu et multicolore, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-turquoise-bleu-multicolore-zf-047-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Turquoise en zellige de Fès, turquoise, bleu et multicolore, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-048": [
+  {
+   "src": "/img/fontaines/fontaine-murale-emeraude-vert-blanc-zf-048-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Émeraude en zellige de Fès, vert émeraude et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-emeraude-vert-blanc-zf-048-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Émeraude en zellige de Fès, vert émeraude et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-059": [
+  {
+   "src": "/img/fontaines/fontaine-murale-andalouse-bleu-vert-rouge-jaune-zf-059-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Andalouse en zellige de Fès, bleu, vert, rouge et jaune, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-andalouse-bleu-vert-rouge-jaune-zf-059-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Andalouse en zellige de Fès, bleu, vert, rouge et jaune, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-070": [
+  {
+   "src": "/img/fontaines/fontaine-murale-fleurs-bleu-blanc-zf-070-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Fleurs bleues en zellige de Fès, bleu de fès et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-fleurs-bleu-blanc-zf-070-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Fleurs bleues en zellige de Fès, bleu de fès et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-072": [
+  {
+   "src": "/img/fontaines/fontaine-murale-naturelle-beige-ivoire-zf-072-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Naturelle en zellige de Fès, beige et ivoire, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-naturelle-beige-ivoire-zf-072-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Naturelle en zellige de Fès, beige et ivoire, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-077": [
+  {
+   "src": "/img/fontaines/fontaine-murale-naturelle-sans-robinet-beige-zf-077-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Naturelle sans robinet en zellige de Fès, beige et ivoire, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-naturelle-sans-robinet-beige-zf-077-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Naturelle sans robinet en zellige de Fès, beige et ivoire, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-099": [
+  {
+   "src": "/img/fontaines/fontaine-murale-arbre-de-vie-vert-beige-zf-099-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Arbre de vie en zellige de Fès, vert et beige, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-arbre-de-vie-vert-beige-zf-099-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Arbre de vie en zellige de Fès, vert et beige, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-101": [
+  {
+   "src": "/img/fontaines/fontaine-murale-vert-profond-zf-101-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Vert profond en zellige de Fès, vert émaillé, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-vert-profond-zf-101-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Vert profond en zellige de Fès, vert émaillé, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-103": [
+  {
+   "src": "/img/fontaines/fontaine-murale-medina-bleu-rouge-vert-zf-103-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Médina en zellige de Fès, bleu, rouge, vert et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-medina-bleu-rouge-vert-zf-103-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Médina en zellige de Fès, bleu, rouge, vert et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-104": [
+  {
+   "src": "/img/fontaines/fontaine-murale-riad-bleu-rouge-noir-zf-104-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Riad en zellige de Fès, bleu, rouge, noir et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-riad-bleu-rouge-noir-zf-104-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Riad en zellige de Fès, bleu, rouge, noir et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-105": [
+  {
+   "src": "/img/fontaines/fontaine-murale-damier-bleu-blanc-zf-105-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Damier bleu en zellige de Fès, bleu de fès et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-damier-bleu-blanc-zf-105-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Damier bleu en zellige de Fès, bleu de fès et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-106": [
+  {
+   "src": "/img/fontaines/fontaine-murale-losanges-bleu-blanc-zf-106-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Losanges bleus en zellige de Fès, bleu de fès et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-losanges-bleu-blanc-zf-106-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Losanges bleus en zellige de Fès, bleu de fès et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-107": [
+  {
+   "src": "/img/fontaines/fontaine-murale-couronne-blanc-bleu-rouge-vert-zf-107-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Couronne en zellige de Fès, blanc, bleu, rouge et vert, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-couronne-blanc-bleu-rouge-vert-zf-107-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Couronne en zellige de Fès, blanc, bleu, rouge et vert, vue de trois quarts droite",
+   "illustration": true
+  }
+ ],
+ "ZF-108": [
+  {
+   "src": "/img/fontaines/fontaine-murale-jardin-bleu-vert-orange-zf-108-vue-gauche.webp",
+   "label": "Vue de gauche",
+   "alt": "Fontaine murale Jardin en zellige de Fès, bleu, vert, orange et blanc, vue de trois quarts gauche",
+   "illustration": true
+  },
+  {
+   "src": "/img/fontaines/fontaine-murale-jardin-bleu-vert-orange-zf-108-vue-droite.webp",
+   "label": "Vue de droite",
+   "alt": "Fontaine murale Jardin en zellige de Fès, bleu, vert, orange et blanc, vue de trois quarts droite",
+   "illustration": true
+  }
  ]
 }

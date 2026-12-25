@@ -1193,3 +1193,11 @@ footer{padding:36px 0 16px}
 .glaze-fam-dots i:first-child{margin-left:0}
 .glaze-grid{grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:14px}
 .glaze-meta strong{font-size:16px}
+/* Galerie : perspectives (fond studio) et mention d’illustration. */
+.gallery-stage.gallery-view{background:linear-gradient(#d4b69c,#ead2c0)}
+.gallery-stage.gallery-view>img,.gallery-thumb-image.gallery-view img{object-fit:contain}
+.gallery-thumb-image.gallery-view{background:linear-gradient(#d4b69c,#ead2c0)}
+.gallery-badge{position:absolute;left:12px;bottom:12px;background:#fffffff0;border-radius:var(--r-control);padding:5px 10px;font:500 12px var(--sans);color:var(--muted)}
+/* H1 produit sur une seule ligne : la taille s’adapte à la longueur du nom. */
+.product-premium .product-page-copy h1{white-space:nowrap;max-width:none;font-size:min(46px,calc(84vw / var(--len,24)))}
+@media(max-width:850px){.product-premium .product-page-copy h1{font-size:min(40px,calc(205vw / var(--len,24)))}}
