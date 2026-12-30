@@ -2,7 +2,7 @@ import {ImageResponse} from 'next/og';
 import {readFile} from 'node:fs/promises';
 import {join} from 'node:path';
 
-export const alt='Zellij Fassi — fontaines et mobilier en zellige de Fès, faits main à Marrakech';
+export const alt='Zellij Fassi — fontaines murales en zellige de Fès, faites main à Marrakech';
 export const size={width:1200,height:630};
 export const contentType='image/png';
 
