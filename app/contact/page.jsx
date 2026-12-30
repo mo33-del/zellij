@@ -14,7 +14,7 @@ export default async function Contact({searchParams}){
  <JsonLd data={faqLd(contactFaqs)}/><JsonLd data={webPageLd({type:'ContactPage',name:'Contact et devis gratuit',description:metadata.description,path:'/contact'})}/>
  <PageHero title="Contact et devis gratuit" path="/contact" crumb="Contact" lead="Décrivez votre projet : nous revenons vers vous avec une proposition de couleurs, de dimensions et un devis ferme sous 24 h, du lundi au samedi."/>
  <div className="shell inner-body contact-layout">
- <section aria-labelledby="form-title"><h2 id="form-title" className="sr-only">Formulaire de demande</h2><QuoteForm defaultType={['Devis','Échantillons','Professionnel','Autre'].includes(type)?type:'Devis'} product={typeof produit==='string'?produit.slice(0,160):''}/></section>
+ <section aria-labelledby="form-title"><h2 id="form-title" className="sr-only">Formulaire de demande</h2><QuoteForm defaultType={['Devis','Sur mesure','Professionnel','Autre'].includes(type)?type:'Devis'} product={typeof produit==='string'?produit.slice(0,160):''}/></section>
  <aside className="contact-aside">
  <div className="contact-card"><h2>Nous joindre directement</h2>
  <a className="contact-line" href={whatsappUrl(quoteMessage())} target="_blank" rel="noopener" data-track="whatsapp_contact"><Icon name="whatsapp"/><span><strong>WhatsApp</strong>{site.phoneLabel}</span></a>

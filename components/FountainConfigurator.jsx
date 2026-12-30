@@ -33,7 +33,7 @@ function initialPreset(finish=''){
 }
 
 // Aperçu : panneau à damier, arche outrepassée à motif étoilé, robinet, bassin. Zones cliquables.
-function Preview({c,w,h,zone,onZone}){
+export function Preview({c,w,h,zone,onZone}){
  const s=Math.min(340/w,480/h),W=w*s,H=h*s,x=(400-W)/2,y=520-H;
  const panelH=H*.7,b=Math.max(W*.07,12),ix=x+b,iw=W-2*b,iy=y+b;
  const aw=iw*.64,ax=x+(W-aw)/2,top=iy+H*.07,bottom=y+H*.66,sh=top+aw*.7,st=aw*.05;

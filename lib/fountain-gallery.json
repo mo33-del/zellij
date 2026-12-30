@@ -15,12 +15,16 @@
   {
    "src": "/img/fontaines/fontaine-murale-arche-verte-vert-blanc-zf-002-2.webp",
    "label": "En situation 1",
-   "alt": "Fontaine murale Arche verte en zellige de Fès, vert, blanc et vert d’eau, installée dans un patio"
+   "alt": "Fontaine murale Arche verte en zellige de Fès, vert, blanc et vert d’eau, installée dans un patio",
+   "illustration": true,
+   "scene": true
   },
   {
    "src": "/img/fontaines/fontaine-murale-arche-verte-vert-blanc-zf-002-3.webp",
    "label": "En situation 2",
-   "alt": "Fontaine murale Arche verte en zellige de Fès, vert, blanc et vert d’eau, mise en scène avec du mobilier en zellige"
+   "alt": "Fontaine murale Arche verte en zellige de Fès, vert, blanc et vert d’eau, mise en scène avec du mobilier en zellige",
+   "illustration": true,
+   "scene": true
   }
  ],
  "ZF-003": [

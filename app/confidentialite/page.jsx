@@ -2,7 +2,7 @@
 import LegalPage from '../../components/LegalPage';
 import {site,legal} from '../../lib/site';
 
-export const metadata={title:'Politique de confidentialité',description:'Comment Zellij Fassi collecte et utilise vos données personnelles lors d’une demande de devis ou d’échantillons.',alternates:{canonical:'/confidentialite'}};
+export const metadata={title:'Politique de confidentialité',description:'Comment Zellij Fassi collecte et utilise vos données personnelles lors d’une demande de devis.',alternates:{canonical:'/confidentialite'}};
 
 export default function Page(){
  return <LegalPage title="Politique de confidentialité" crumb="Confidentialité" path="/confidentialite" updated="24 décembre 2026" sections={[

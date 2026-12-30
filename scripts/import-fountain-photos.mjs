@@ -43,7 +43,7 @@ for(const dir of readdirSync(SRC,{withFileTypes:true}).filter(d=>d.isDirectory()
   }
   const out=base+'-'+(scenes.length+2)+'.webp';
   ffmpeg(path,`crop=iw:ih*${1-LOGO_SCENE}:0:0,scale='min(1400,iw)':-2`,'public'+out);
-  scenes.push({src:out,label:'En situation',alt:desc+(scenes.length?', mise en scène avec du mobilier en zellige':', installée dans un patio')});
+  scenes.push({src:out,label:'En situation',illustration:true,scene:true,alt:desc+(scenes.length?', mise en scène avec du mobilier en zellige':', installée dans un patio')});
  }
  const list=[...views.sort((a,b)=>a.order-b.order).map(({order,...x})=>x),...scenes.map((s,i)=>({...s,label:scenes.length>1?'En situation '+(i+1):'En situation'}))];
  if(list.length)gallery[id]=list;

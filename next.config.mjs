@@ -4,6 +4,8 @@ const nextConfig = {
   async redirects(){
     return [
       {source:'/index.html',destination:'/',permanent:true},
+      // Pas d’envoi d’échantillons : l’ancienne page renvoie vers le nuancier (choix du design).
+      {source:'/echantillons',destination:'/nuancier',permanent:true},
       // Anciennes adresses en .html : collections et catalogue (les produits sont redirigés par app/[categorie]/page.jsx).
       {source:'/catalogue.html',has:[{type:'query',key:'categorie',value:'(?<cat>fontaines|tables|vasques|miroirs|panneaux|jardinieres)'}],destination:'/:cat',permanent:true},
       {source:'/catalogue.html',destination:'/catalogue',permanent:true},

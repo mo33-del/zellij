@@ -26,7 +26,7 @@ export default function HomePalette(){
    <h2 id="paletteTitle">Vos couleurs, notre zellige</h2>
    <p>Plus de 90 références d’émaux de Fès, une infinité de compositions. Survolez une harmonie pour voir le motif changer.</p>
    <ul className="harmony-list">{HARMONIES.map(([n,...cs],k)=><li key={n}><button type="button" aria-pressed={i===k} onMouseEnter={()=>setI(k)} onFocus={()=>setI(k)} onClick={()=>setI(k)}><span className="harmony-dots">{cs.map(c=><i key={c} style={{background:hex(c)}}/>)}</span>{n}</button></li>)}</ul>
-   <div className="actions"><Link href="/nuancier" className="button">Explorer le nuancier<Icon name="arrow" size={16}/></Link><Link href="/echantillons" className="text-link">Recevoir des échantillons <Icon name="arrow" size={16}/></Link></div>
+   <div className="actions"><Link href="/nuancier" className="button">Explorer le nuancier<Icon name="arrow" size={16}/></Link><Link href="/fontaines" className="text-link">Voir les fontaines <Icon name="arrow" size={16}/></Link></div>
   </div>
  </div></section>;
 }
