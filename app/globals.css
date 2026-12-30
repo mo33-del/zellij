@@ -1421,3 +1421,14 @@ body,.section-heading p,.prose p,.guide-body p,.guide-body li,.faq-list p,.produ
 .blog-card-img img{object-fit:cover}
 .blog-card-img .zellige-pattern{position:absolute;inset:0}
 @media(max-width:1050px){.article-layout{grid-template-columns:1fr}.content-article .content-aside{position:static;flex-direction:row;flex-wrap:wrap}.content-article .content-aside>*{flex:1 1 280px}}
+
+/* Paragraphes des articles et pages de contenu : pleine largeur de la colonne, sans coupure à 65 caractères */
+.guide-body p,.guide-body li,.guide-body .answer,.guide-body .content-note,.content-page .guide-lead{max-width:none}
+
+/* « À retenir » : espacement intérieur équilibré */
+.guide-body .key-points{padding:26px 28px 28px;margin-top:40px;border-top:1px solid var(--line)}
+.guide-body .key-points h2{margin:0 0 16px}
+.guide-body .key-points ul{margin:0;gap:10px}
+/* « Pour aller plus loin » : 3 cartes sur une ligne en desktop */
+.guide-body .content-links .guide-links{display:grid;padding:0;margin:0;gap:12px}
+@media(min-width:851px){.guide-body .content-links .guide-links{grid-template-columns:repeat(3,minmax(0,1fr))}.content-links .guide-links a{height:100%;padding:16px 18px}.content-links .guide-links strong{font-size:20px}}
